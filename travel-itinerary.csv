@@ -1,0 +1,13 @@
+Day,Local time,Item,Details,Who,Status
+Before,,Passports and visas,Check validity for every traveller,Assistant,Done
+Before,,Packing list,Share with the household,Household staff,Done
+Before,,House,Pause deliveries and brief staff,Assistant,To do
+Day 1,06:00,Driver,Pick-up at the house,Driver,Confirmed
+Day 1,09:00,Flight,London to Dubai,Family,Booked
+Day 1,20:00,Arrival,Car waiting and hotel ready,Hotel,Confirmed
+Day 2,10:00,Free morning,,Family,
+Day 2,13:00,Family lunch,Table booked,Family,Confirmed
+Day 2,17:00,Desert trip,Driver booked,Family,Confirmed
+Day 3,09:30,Principal meeting,Papers printed the night before,Principal,Confirmed
+Day 3,14:00,Papers for signature,Send for signature and file copies,Principal,To do
+Day 3,19:30,Dinner with guests,Confirm menu and number of guests,Principal,To do
